@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Explore Ideas – LaunchPad</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="particles"></div>
+
+<nav>
+  <div class="logo">🚀 LaunchPad</div>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="explore.html" class="active">Explore</a></li>
+    <li><a href="profile.html">Profile</a></li>
+    <li id="authLink"><a href="login.html">Login</a></li>
+  </ul>
+  <div class="toggle-mode">🌙</div>
+</nav>
+
+<section class="explore-section">
+  <h2>Explore Student Ideas</h2>
+
+  <div class="controls">
+    <input type="text" id="searchInput" placeholder="Search ideas...">
+    <div class="custom-select" id="categoryFilter">
+  <div class="select-selected">All Categories</div>
+  <div class="select-items select-hide">
+    <div data-value="all">All Categories</div>
+    <div data-value="Handmade Crafts">Handmade Crafts</div>
+    <div data-value="Digital Designs">Digital Designs</div>
+    <div data-value="Mini SaaS">Mini SaaS</div>
+    <div data-value="Study Materials">Study Materials</div>
+  </div>
+</div>
+  </div>
+
+  <div id="ideasContainer" class="cards"></div>
+</section>
+
+<div id="modal" class="modal hidden">
+  <div class="modal-content">
+    <span class="close">&times;</span>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<div id="toast"></div>
+
+<script src="script.js"></script>
+</body>
+</html>

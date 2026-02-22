@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Profile – LaunchPad</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <div class="logo">🚀 LaunchPad</div>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="explore.html">Explore</a></li>
+    <li><a href="profile.html" class="active">Profile</a></li>
+  </ul>
+  <div class="toggle-mode">🌙</div>
+</nav>
+
+<section class="profile-section">
+  <h2>Your Profile</h2>
+  <div id="profileInfo"></div>
+
+  <div class="profile-card">
+    <h3>Upload New Startup Idea</h3>
+
+    <form id="ideaForm">
+      <input type="text" id="ideaTitle" placeholder="Startup Title" required>
+
+      <select id="ideaCategory">
+        <option>Handmade Crafts</option>
+        <option>Digital Designs</option>
+        <option>Mini SaaS</option>
+        <option>Study Materials</option>
+      </select>
+
+      <textarea id="ideaDesc" placeholder="Description" required></textarea>
+
+      <input type="number" id="ideaGoal" placeholder="Funding Goal (₹)" required>
+
+      <button type="submit" class="btn">Publish Idea</button>
+    </form>
+  </div>
+
+  <div id="userIdeas" class="cards"></div>
+</section>
+
+<div id="toast"></div>
+<script src="script.js"></script>
+</body>
+</html>
